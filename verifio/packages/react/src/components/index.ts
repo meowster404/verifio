@@ -1,0 +1,11 @@
+export { default as BaseInput } from './BaseInput';
+export * from './PANInput';
+export * from './AadhaarInput';
+export * from './EmailInput';
+export * from './GSTInput';
+export * from './IFSCInput';
+export * from './PasswordInput';
+export * from './PhoneInput';
+export * from './PincodeInput';
+export * from './StudentEmailInput';
+export * from './URLInput';
