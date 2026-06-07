@@ -9,7 +9,7 @@ import {
   validatePincode,
   validateURL,
   validateIFSC,
-} from 'verifio';
+} from '@meowster404/verifio';
 
 export { useVerifio };
 

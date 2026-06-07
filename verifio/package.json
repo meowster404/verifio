@@ -2,6 +2,17 @@
   "name": "verifio",
   "version": "0.0.0",
   "private": true,
+  "description": "TypeScript validation utilities and React components",
+  "homepage": "https://github.com/meowster404/verifio#readme",
+  "bugs": {
+    "url": "https://github.com/meowster404/verifio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meowster404/verifio.git"
+  },
+  "license": "MIT",
+  "author": "Abhijith Ramesh",
   "workspaces": [
     "packages/*",
     "apps/*"

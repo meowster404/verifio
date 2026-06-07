@@ -1,6 +1,6 @@
 {
-  "name": "@verifio/react",
-  "version": "0.1.0",
+  "name": "@meowster404/verifio-react",
+  "version": "0.1.2",
   "description": "React hooks and components for Verifio",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -13,6 +13,9 @@
     }
   },
   "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "files": [
     "dist"
   ],
@@ -29,7 +32,7 @@
     "react-dom": "^18.0.0 || ^19.0.0"
   },
   "dependencies": {
-    "verifio": "*"
+    "@meowster404/verifio": "^0.3.0"
   },
   "devDependencies": {
     "@storybook/addon-essentials": "^8.0.0",

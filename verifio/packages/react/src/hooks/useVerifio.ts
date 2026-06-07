@@ -1,5 +1,5 @@
-import { useState, useCallback, useEffect } from 'react';
-import { ValidationResult } from 'verifio';
+import { useState, useCallback } from 'react';
+import { ValidationResult } from '@meowster404/verifio';
 
 export interface UseVerifioProps {
   initialValue?: string;
