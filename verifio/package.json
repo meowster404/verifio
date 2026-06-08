@@ -14,8 +14,7 @@
   "license": "MIT",
   "author": "Abhijith Ramesh",
   "workspaces": [
-    "packages/*",
-    "apps/*"
+    "packages/*"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
